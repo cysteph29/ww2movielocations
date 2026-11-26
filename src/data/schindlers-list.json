@@ -1,0 +1,13 @@
+{
+  "id": "schindlers-list",
+  "title": "Schindler’s List",
+  "year": 1993,
+  "places": [
+    {"id":"krakow","name":"Kraków — city setting","latitude":50.06143,"longitude":19.93658,"summary":"Schindler arrives in occupied Kraków and cultivates German officers and business contacts to establish his enterprise."},
+    {"id":"ghetto","name":"Kraków ghetto — Podgórze","latitude":50.045278,"longitude":19.954722,"summary":"Jewish families are forced into the ghetto, whose violent liquidation Schindler witnesses from a nearby hillside."},
+    {"id":"emalia","name":"Schindler’s enamelware factory","latitude":50.0474,"longitude":19.96175,"summary":"Schindler employs Jewish workers at his enamelware factory, increasingly using the business to protect them."},
+    {"id":"plaszow","name":"Płaszów concentration camp","latitude":50.0325,"longitude":19.96375,"summary":"Amon Göth terrorizes the prisoners at Płaszów while Schindler bargains to protect workers and secure their transfer."},
+    {"id":"birkenau","name":"Auschwitz-Birkenau","latitude":50.034695,"longitude":19.178028,"summary":"The women on Schindler’s list are sent to Auschwitz-Birkenau before he secures their release to his new factory."},
+    {"id":"brunnlitz","name":"Brünnlitz factory — Brněnec","latitude":49.62779,"longitude":16.5241,"summary":"Schindler shelters his workers in the relocated factory until the war ends and they bid him farewell."}
+  ]
+}
